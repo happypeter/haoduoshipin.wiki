@@ -30,5 +30,5 @@ HC 要像 rails 一样 a) choosing a side，ngnix 和 apache 你只能选一样�
 这是我的一期 happycasts 的用语，很没个性。同样这个内容放到 haoqicat 的一门课中就比较合适。以后 hc 还是专注实际操作吧。
 
 ### 视频样式
-[视频样式细则]
+[[视频样式细则]]
 
