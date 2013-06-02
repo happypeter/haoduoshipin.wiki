@@ -11,6 +11,11 @@ HC 要像 rails 一样 a) choosing a side，ngnix 和 apache 你只能选一样�
 
 ### 梁文道的开卷八分钟
 开局结尾都没有套话，都是很动感的音乐，挺好。
+### talk flow
+
+- first: what to do? show people the thing.
+- second: why this is nice?
+- third: how to get this.
 
 ### 不讲理论
 > 这个 -dev 呢代表头文件包...
