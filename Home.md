@@ -1,7 +1,17 @@
 ### HC 是 web developer 的技巧库
 
-Q: hc 上的内容如何选择？
-A: 对小团队创业 web 项目, 有帮助的内容。For People Building Things.HC 要像 rails 一样 a) choosing a side，ngnix 和 apache 你只能选一样，本着简约高于效率的原则，我们选择 apache，那么 nginx 的内容绝对不讲，讲了的也要标注作废，简约高于全面 b）渐变而不突变，元件取舍时要考虑到社区，不要给大家带来不变。
+##### Q: hc 上的内容如何选择？
+A: HC 要像 rails 一样 a) choosing a side，ngnix 和 apache 你只能选一样，本着简约高于效率的原则，我们选择 apache，那么 nginx 的内容绝对不讲，讲了的也要标注作废，简约高于全面 b）渐变而不突变，元件取舍时要考虑到社区，不要给大家带来不变。
+
+##### Q: 为谁而生？
+A: happycasts 或者任何一个站点，如果在生产内容的时候头脑中没有定位好具体的观众，那么很可能就会把内容做乱，做杂。具体到 happycasts，我想落脚到下面的关键点：
+
+- 在校大学生
+- web 技术的初学者
+- 创业项目的团队成员
+- People building the thing.
+
+不是以上几点的集合，而是他们的交集。
 
 [[商业模式]]
 
