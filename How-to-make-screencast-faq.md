@@ -55,7 +55,7 @@ Q: the format is so simple, why it appeals so many people?
 A: It's like I am sitting next to the person, and we are watching the paper together.
 I 90% of the time walk through the problem real time, this is kind of humanity there.
 
-### Why you neeed to be entertaining?
+### Why you need to be entertaining?
 
 No matter you are writing a book, or give a presentation, you are communicating with human not machine, so the talk need to concern about the human aspect.
 
