@@ -77,8 +77,6 @@ Say, I am trying to share `cscope` cause I think its cool to use if you do a lot
 ### What did you learn from Khanacademy?
 
 http://www.youtube.com/watch?v=zxJgPHM5NYI
-Q: Have you thought put yourself visually on the vedio?
-A: If a funny face there, it will be hard to focus.
 
 Q: the format is so simple, why it appeals so many people?
 A: It's like I am sitting next to the person, and we are watching the paper together.
@@ -87,5 +85,3 @@ I 90% of the time walk through the problem real time, this is kind of humanity t
 ### Why you need to be entertaining?
 
 No matter you are writing a book, or give a presentation, you are communicating with human not machine, so the talk need to concern about the human aspect.
-
-some videos really makes me sleepy.
