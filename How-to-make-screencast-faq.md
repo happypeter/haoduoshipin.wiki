@@ -1,13 +1,3 @@
-1. SHOW DON'T TELL
-   don't try to explain things to people, screencasts is not for these, slides
-   is. Just do your work, talk a bit so people can follow you, do not talk to
-   much.
-
-however great a graph helps with explaining things, I won't use it!
-casue "limit the number the details" is key!
-
-
-
 ### Does happycasts need to be sweet?
 
 YES, it is sweet, it is lovely, it does not scare you away but showing you tons of
@@ -28,7 +18,6 @@ learn at the same time.
    Never do big code in the video, but small code sometimes is just not as fun.
 1. having skull and meat
    make the essential things covered, but also try to make it beautiful and interesting
-
 
 ### what's in a cast?
 
