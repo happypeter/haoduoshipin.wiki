@@ -77,16 +77,15 @@ commands, while its easy for me, so I can lead the way, and explain a bit to hel
 
 ### what's in a cast?
 
-1. a topic as the hard core
-1. all refs online with proper comments, this is important casue happycast itself is not about "learning" but "using"
-   that's why I need to point people to the right place to learn.
-1. ...
-# Forget about theroy
+A topic as the hard core, it's like writing a article.
+
+# Will you talk about theories in the screencasts?
+
 Do not try to do too much.
 Happycasts is about tips/skills, not understanding/explaining things
 Just Be railscasts.com, NOT gitcasts.com
 
-There is a lot of buzz on everybosy's blog about fuzzfinder, ctags, sendmail, but there is not really a nice railscasts.com quality screencast as a gateway to them, search in youtube and youku, I know I can easily makr a screencast on those things and people would love to share it. So happycasts--world's best screencasts on Linux toys.
+There is a lot of buzz on everybosy's blog about fuzzfinder, ctags, sendmail, but there is not really a nice railscasts.com quality screencast as a gateway to them, search in youtube andy ouku, I know I can easily makr a screencast on those things and people would love to share it. So happycasts--world's best screencasts on Linux toys.
 
 I think every cast, shall start with "today our pain is ..., and here is the fix..."
 
@@ -97,10 +96,13 @@ I will say: there is so much out of this diagram, I can talk about it for a day,
 Q: How to decide the angle to give the talk?
 A: Try to follow DHH, try to follow codeschool.com/org, try to follow Scott, all of them talk in different angle, but all of them are good options for me, since they are by their nature good programmers themselves(NOT like some Chiese stupid boring techers), following them, there is no way for happycasts to go wrong. Right now, I will try to be close to railscasts.com.
 
-### if you don't use sth in person, don't share it.
+### Do you have to use sth in person for a while before you can make a cast for it?
 
-Now I am trying to share `scope` cause I think its cool to use if you do a lot of C coding. But if you do not use it in person, you will going to make a shit, you won't have passion to update it. Also, most of your audience are people like you, so if you do not code C a lot, it is very like they do not either.
-# khan Academy
+Yes!
+
+Say, I am trying to share `cscope` cause I think its cool to use if you do a lot of C coding. But if you do not use it in person, you will going to make a shit, you won't have passion to update it. Also, most of your audience are people like you, so if you do not code C a lot, it is very like they do not either.
+### What do you learn from khan Academy?
+
 http://www.youtube.com/watch?v=zxJgPHM5NYI
 Q: Have you thought put yourself visually on the vedio?
 A: If a funny face there, it will be hard to focus.
@@ -109,8 +111,8 @@ Q: the format is so simple, why it appeals so many people?
 A: It's like I am sitting next to the person, and we are watching the paper together.
 I 90% of the time walk through the problem real time, this is kind of humanity there.
 
-### Need to be entertaining
+### Why you neeed to be entertaining?
 
-No matter you are writing a book, or give a presentation, you are communicating with human not machine, so the talk need to concern about the homan aspect.+
+No matter you are writing a book, or give a presentation, you are communicating with human not machine, so the talk need to concern about the human aspect.
 
-some speeches really made me sleepy.
+some videos really makes me sleepy.
