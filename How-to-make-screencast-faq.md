@@ -72,7 +72,6 @@ Try to follow DHH, try to follow codeschool.com/org, try to follow Scott, all of
 Yes!
 
 Say, I am trying to share `cscope` cause I think its cool to use if you do a lot of C coding. But if you do not use it in person, you will going to make a shit, you won't have passion to update it. Also, most of your audience are people like you, so if you do not code C a lot, it is very like they do not either.
-### What do you learn from khan Academy?
 
 ### What did you learn from Khanacademy?
 
