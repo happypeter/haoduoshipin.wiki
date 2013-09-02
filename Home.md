@@ -15,24 +15,19 @@ A: happycasts 或者任何一个站点，如果在生产内容的时候头脑中
 
 [[商业模式]]
 
-### talk flow
+### 一个视频中的内容大致如何安排？
 
-- first: what to do? show people the thing.
-- second: why this is nice?
-- third: how to get this.
+首先用1分钟介绍一下本集视频将要讲什么，然后聊一下为什么这种方案比别的方案好，最后主体部分开始演示如何做出这个东西来。
 
-### 不讲理论
-> 这个 -dev 呢代表头文件包...
-
-这是我的一期 happycasts 的用语，很没个性。同样这个内容放到 haoqicat 的一门课中就比较合适。以后 hc 还是专注实际操作吧。
-
-### 快点讲
+### 快点讲，有什么好处？
 想好了再讲，别一边讲一边想。在发音清晰，语气有适当抑扬顿挫的前期下，越快越能吸引人。
 录制要整段的录，至少要三句话。说半句的情况以后要禁止，每次必须完成一个点。
 
-### chosing a side!
+### 要选择自己的立场？还是中性客观，什么方案都给介绍一下？
+
+Choosing A Side!
 
 say I want do a episode on rails-ajax, sure there are several ways you can do it. But don't try to make them all clear, instead choose the best, at least best in your mind.
 
-### 视频样式
+### 视频的大小？字体大小？等等这些具体样式细节是如何规定的？
 [[视频样式细则]]
