@@ -38,3 +38,7 @@ say I want do a episode on rails-ajax, sure there are several ways you can do it
 ### 视频的大小？字体大小？等等这些具体样式细节是如何规定的？
 
 [[视频样式细则]]
+
+### 录视频用的是什么软件工具？
+
+我是用的 Mac 系统，显示键盘字符的工具叫 keycastr，视频中显示的 ubuntu 其实是跑在 virtualbox 虚拟机里的。 录制工具是跑在 Mac 下的 screenflow.
