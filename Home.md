@@ -30,7 +30,7 @@ A: happycasts 或者任何一个站点，如果在生产内容的时候头脑中
 我是用的 Mac 系统，显示键盘字符的工具叫 keycastr，视频中显示的 ubuntu 其实是跑在 virtualbox 虚拟机里的。 录制工具是跑在 Mac 下的 screenflow.
 
 
-### What did you learn from Khanacademy?
+### 从 Khanacademy 学到了什么?
 
 http://www.youtube.com/watch?v=zxJgPHM5NYI
 
@@ -38,14 +38,11 @@ Q: the format is so simple, why it appeals so many people?
 A: It's like I am sitting next to the person, and we are watching the paper together.
 I 90% of the time walk through the problem real time, this is kind of humanity there.
 
-### Why you need to be entertaining?
-
-No matter you are writing a book, or give a presentation, you are communicating with human not machine, so the talk need to concern about the human aspect.
-
+### 视频尺寸是多少?
 所以现在就是直接 1280x720 来录制，导出就按100%。
 注：早期的视频用的是 1024x768
 
-### Terminal style
+### ubuntu 终端采用什么样式？
 
     gnome-terminal --full-screen --hide-menubar
 
@@ -53,21 +50,17 @@ termial -> edit profile -> disable scrollbar
 
 注意保持 terminal 的字体大小和网页上的字体比较接近。"DejaVu Sans Mono 12" 这个正好。这个 font 也比默认那个简洁，默认那个字体太钩钩，命令行满屏都是信息时很乱。
 
-### keycastr
+### keycastr 的颜色设置？
 
-Turn keycastr background color to "Teal"(looks like the blackboard), it is more comfortable to look, and clearer.
+这是用来显示按键的小应用，跑在 mac 上的， background color to "Teal"
 
-
-### time
+### 为何时间都是 10 分钟？
 
 make it 10 mins, try to show people as much as I can, lead them step by step towards getting the job done.
-10 mins means the audience's time is cherished, and 10mins means not too much works for myself, so limit does bring goodies.
+10 mins means the audience's time is cherished, and 10mins means not too much works for myself, so limit does bring advantages.
 
 
-### mouse pointer on the screen
-if the mouse positions are differnet on two adjacent clips, it is ugly.
-the fix is simple, click on the vm screen once, then move the mouse out of vm
-screen. the terminal will just work, and firefox will just work, when you move
-the mouse in, you don't need to click again.
-
-edit: now we have http://manpages.ubuntu.com/manpages/hardy/man1/unclutter.1.html this become no issue
+### 为什么要在鼠标不动的时候隐藏鼠标箭头？
+因为视频是很多小片拼起来的，两个相邻小片段的鼠标位置如果不同，拼到一起就会很不好看。
+目前采用 http://manpages.ubuntu.com/manpages/hardy/man1/unclutter.1.html
+这样当鼠标不动的时候鼠标箭头就自动被隐藏了。
