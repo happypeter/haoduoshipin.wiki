@@ -13,12 +13,6 @@
 - 真正录的时候，一小段一小段的录最后拼到一起。
 - 内容不必先写文字稿，因为有文字稿会使叙述更为僵硬。但是在具体录每一个小段的时候，要反复多练习几遍已达到流畅。这个就是 railscasts.com 作者的方法。
 
-### 要选择自己的立场？还是中性客观，什么方案都给介绍一下？
-
-Choosing A Side!
-
-say I want do a episode on rails-ajax, sure there are several ways you can do it. But don't try to make them all clear, instead choose the best, at least best in your mind.
-
 ### 视频的大小？字体大小？等等这些具体样式细节是如何规定的？
 
 [[视频样式细则]]
@@ -29,8 +23,8 @@ say I want do a episode on rails-ajax, sure there are several ways you can do it
 
 ### Does happycasts need to be sweet?
 
-YES, it is sweet, it is lovely, it does not scare you away but showing you tons of
-advanced fetures of softwareX. Instead, it just gives you the most useful and
+YES, it is sweet, it is lovely, it does not scare you away by showing you tons of
+advanced features of softwareX. Instead, it just gives you the most useful and
 tips you will be most interested about softwareX. After finishing one cast,
 you will say, he this software will be useful, and it is not difficult to
 learn at the same time.
@@ -39,14 +33,7 @@ learn at the same time.
    people say sometimes it's hard to pause on the point they want
 1. 说话时声音要高，要向上挑，就像福尔摩斯，就像
    http://www.lynda.com/home/Player.aspx?lpk4=114841&playChapter=True
-1. It's has to be a stroy, sweet, sweet, sweet stuff
-   1. the logic and usefulness is secondary
-   1. All I need to foucs on it to get people's attention and interest
 
-1. code sth samll, show sth cool
-   Never do big code in the video, but small code sometimes is just not as fun.
-1. having skull and meat
-   make the essential things covered, but also try to make it beautiful and interesting
 
 ### what's in a cast?
 
