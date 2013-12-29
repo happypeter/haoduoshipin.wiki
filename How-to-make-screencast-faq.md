@@ -21,44 +21,6 @@
 
 我是用的 Mac 系统，显示键盘字符的工具叫 keycastr，视频中显示的 ubuntu 其实是跑在 virtualbox 虚拟机里的。 录制工具是跑在 Mac 下的 screenflow.
 
-### Does happycasts need to be sweet?
-
-YES, it is sweet, it is lovely, it does not scare you away by showing you tons of
-advanced features of softwareX. Instead, it just gives you the most useful and
-tips you will be most interested about softwareX. After finishing one cast,
-you will say, he this software will be useful, and it is not difficult to
-learn at the same time.
-
-1. need to give people a second to retype the commands,+
-   people say sometimes it's hard to pause on the point they want
-1. 说话时声音要高，要向上挑，就像福尔摩斯，就像
-   http://www.lynda.com/home/Player.aspx?lpk4=114841&playChapter=True
-
-
-### what's in a cast?
-
-Mainly in every cast, I will show you a practical tip, and get sth done. Choose one and only one topic as the hard core, it's like writing a article.
-
-### Will you talk about theories in the screencasts?
-
-No.
-Happycasts is about tips/skills, not understanding/explaining things
-Just Be railscasts.com, NOT gitcasts.com
-
-I think every cast, shall start with "today our pain is ..., and here is the fix..."
-
-"Getting the job done" as the only fix
-trying to talk about http://ndpsoftware.com/git-cheatsheet.html#loc=workspace
-I will say: there is so much out of this diagram, I can talk about it for a day, but now I only have ten mins, so what's should be on top of the priority. Now the answer is happycasts is all above helping people who are building thing right now, so all happycasts episode will be serve the working craftsman, that is talk about things with most practical value with building things up. Pragmatic Programmer I am myself.
-
-###  How to decide the angle to give the talk?
-Try to follow DHH, try to follow codeschool.com/org, try to follow Scott, all of them talk in different angle, but all of them are good options for me, since they are by their nature good programmers themselves(NOT like some Chiese stupid boring techers), following them, there is no way for happycasts to go wrong. Right now, I will try to be close to railscasts.com.
-
-### Do you have to use sth in person for a while before you can make a cast for it?
-
-Yes!
-
-Say, I am trying to share `cscope` cause I think its cool to use if you do a lot of C coding. But if you do not use it in person, you will going to make a shit, you won't have passion to update it. Also, most of your audience are people like you, so if you do not code C a lot, it is very like they do not either.
 
 ### What did you learn from Khanacademy?
 
