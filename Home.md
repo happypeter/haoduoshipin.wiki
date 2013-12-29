@@ -6,7 +6,7 @@ A: happycasts 或者任何一个站点，如果在生产内容的时候头脑中
 
 - 在校大学生
 - web 技术的初学者
-- People building the thing.
+- People building the thing.不讲太理论化的东西，关注动手。
 
 不是以上几点的集合，而是他们的交集。并不是‘好的内容’就可以，而是‘适合的好内容’，直接把 37signals 的内容搬过来肯定不是国内在校大学生能够发生兴趣的。
 
