@@ -1,5 +1,5 @@
 #### hc 上的内容如何选择？
-A: happycasts 是 web developer 的技巧库。具体的点如果有好几个解决方案，就取最好的一个讲，不用面面俱到。
+A: happycasts 是 web developer 的技巧库。如果同一个技巧有好几个解决方案，就取最好的一个讲，不用面面俱到。
 
 ### happycasts 为谁而生？
 A: happycasts 或者任何一个站点，如果在生产内容的时候头脑中没有定位好具体的观众，那么很可能就会把内容做乱，做杂。具体到 happycasts，我想落脚到下面的关键点：
