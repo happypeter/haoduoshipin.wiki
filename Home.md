@@ -1,5 +1,5 @@
 ### Happycasts 上的内容如何选择？
-A: happycasts 是 web developer 的技巧库。如果同一个技巧有好几个解决方案，就取最好的一个讲，不用面面俱到。只要给大家讲清楚解决步骤就可以了，不要试图去讲理论知识，给大家参考文档。老视频中的很多内容想给大家打打基础的，发现都是越讲越糊涂。
+A: happycasts 是 web developer 的技巧库。一个视频就是针对一个实际问题的解决方案。如果同时有好几个解决策略，就取最好的一个讲，不用面面俱到。只要给大家讲清楚解决步骤就可以了，不要试图去讲理论知识，给大家参考文档。
 
 ### happycasts 为谁而生？
 A: happycasts 或者任何一个站点，如果在生产内容的时候头脑中没有定位好具体的观众，那么很可能就会把内容做乱，做杂。具体到 happycasts，我想落脚到下面的关键点：
@@ -39,7 +39,7 @@ A: It's like I am sitting next to the person, and we are watching the paper toge
 I 90% of the time walk through the problem real time, this is kind of humanity there.
 
 ### 视频尺寸是多少?
-所以现在就是直接 1280x720 来录制，导出就按100%。
+所以现在就是直接 1280x720 来录制，导出就按100%的比例。
 注：早期的视频用的是 1024x768
 
 ### ubuntu 终端采用什么样式？
@@ -56,8 +56,7 @@ termial -> edit profile -> disable scrollbar
 
 ### 为何时间都是 10 分钟？
 
-make it 10 mins, try to show people as much as I can, lead them step by step towards getting the job done.
-10 mins means the audience's time is cherished, and 10mins means not too much works for myself, so limit does bring advantages.
+make it 10 mins, try to show people as much as I can. 10 mins means the audience's time is cherished, and 10mins means not too much works for myself, so limit does bring advantages.
 
 
 ### 为什么要在鼠标不动的时候隐藏鼠标箭头？
