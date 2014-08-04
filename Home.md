@@ -39,16 +39,7 @@ termial -> edit profile -> disable scrollbar
 
 注意保持 terminal 的字体大小和网页上的字体比较接近。"DejaVu Sans Mono 12" 这个正好。这个 font 也比默认那个简洁，默认那个字体太钩钩，命令行满屏都是信息时很乱。
 
-### keycastr 的颜色设置？
 
-这是用来显示按键的小应用，跑在 mac 上的， background color to "Teal"
+### deploy
 
-### 为何时间都是 10 分钟？
-
-make it 10 mins, try to show people as much as I can. 10 mins means the audience's time is cherished, and 10mins means not too much works for myself, so limit does bring advantages.
-
-
-### 为什么要在鼠标不动的时候隐藏鼠标箭头？
-因为视频是很多小片拼起来的，两个相邻小片段的鼠标位置如果不同，拼到一起就会很不好看。
-目前采用 http://manpages.ubuntu.com/manpages/hardy/man1/unclutter.1.html
-这样当鼠标不动的时候鼠标箭头就自动被隐藏了。
+- setup on mac: https://github.com/happypeter/happycasts/issues/185
