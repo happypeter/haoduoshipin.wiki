@@ -43,3 +43,9 @@ termial -> edit profile -> disable scrollbar
 ### deploy
 
 - setup on mac: https://github.com/happypeter/happycasts/issues/185
+
+
+### Beautiful sites
+
+- <http://madewithenvy.com/>
+- <https://coderdojo.com/>
