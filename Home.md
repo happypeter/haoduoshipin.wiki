@@ -31,10 +31,3 @@ I 90% of the time walk through the problem real time, this is kind of humanity t
 所以现在就是直接 1280x720 来录制，导出就按100%的比例。
 注：早期的视频用的是 1024x768
 
-### ubuntu 终端采用什么样式？
-
-    gnome-terminal --full-screen --hide-menubar
-
-termial -> edit profile -> disable scrollbar
-
-注意保持 terminal 的字体大小和网页上的字体比较接近。"DejaVu Sans Mono 12" 这个正好。这个 font 也比默认那个简洁，默认那个字体太钩钩，命令行满屏都是信息时很乱。
