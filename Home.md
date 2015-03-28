@@ -38,14 +38,3 @@ I 90% of the time walk through the problem real time, this is kind of humanity t
 termial -> edit profile -> disable scrollbar
 
 注意保持 terminal 的字体大小和网页上的字体比较接近。"DejaVu Sans Mono 12" 这个正好。这个 font 也比默认那个简洁，默认那个字体太钩钩，命令行满屏都是信息时很乱。
-
-
-### deploy
-
-- setup on mac: https://github.com/happypeter/happycasts/issues/185
-
-
-### Beautiful sites
-
-- <http://madewithenvy.com/>
-- <https://coderdojo.com/>
