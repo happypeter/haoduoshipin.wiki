@@ -46,7 +46,7 @@ Meteor 对我来说就是一个 Better Rails ，Meteor 团队其实就是帮咱�
 
 已经有了那么多开发框架了，Laravel ，Django ，Rails ，为何还要发明一个 Meteor 这样一个跟以前的框架都都根本性差别的框架呢？答案就是时代不同了，新时代的 App 应该是实时性为默认的，应该是“类原生应用”为默认的。
 
-![](http://media.haoduoshipin.com/pic/haoduo/182/title-peter.png)
+![](http://media.haoduoshipin.com/pic/haoduo/182/meteor-stack.png)
 
 
 Meteor 是一个制作“新时代”应用的框架，帮我们快速开发出实时应用。Meteor 诞生之前，大公司已经开始做这样的 Web 应用了，但是没有统一的标准，所以开发成本也只要大公司才能负担得起，Meteor 来了，小团队也能快速成型自己的实时产品了。
